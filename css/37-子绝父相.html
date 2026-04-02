@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .father{
+      width: 400px;
+      height: 400px;
+      background-color: #7fd9e1;
+    }
+    .son{
+      /* 相对 绝对 */
+      /* position:absolute; */
+/*    父级设置为绝对定位时，子级会跟着父级移动，所以父级一般设置为相对定位 */
+/* 子绝父相 */
+      position: relative;
+
+      right: 100px;
+      width: 300px;
+      height: 300px;
+      background-color: #f3a7a7;
+    }
+    .sun{
+      position: absolute;
+      left: 20px;
+      /* top: 30px; */
+      bottom: 20px;
+      /* 父级无定位时，以浏览器为参照 */
+      width: 200px;
+      height: 200px;
+      background-color: #e3a5d6;
+    }
+    /* 绝对定位查找父级的方式：就近找定位的父级，如果逐层查找不到这样的父级，就一浏览器窗口为参照 */
+  </style>
+</head>
+<body>
+  <div class="father">
+    <div class="son">
+      <div class="sun"></div>
+    </div>
+  </div>
+</body>
+</html>

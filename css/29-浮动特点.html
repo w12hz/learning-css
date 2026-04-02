@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    /* 浮动：在一行排列，宽高生效，浮动后的标签具有行内块的性质 */
+    .one{
+      width: 100px;
+      height: 100px;
+      background-color: antiquewhite;
+      float: left;
+      /* 半脱标 只设置一个浮动，第一个浮到上面，相当于two为第一个盒子在最左上角，但文字不会被覆盖 */
+      margin-top: 50px;
+      /*  若不想设置两个标签后顶对齐，可设置margin改变位置*/
+    }
+    .two{
+      width: 200px;
+      height: 200px;
+      background-color: cadetblue;
+     float: left;
+     /* 浮动找浮动，两个标签都设置左浮动，顶对齐，则两个标签一起水平排列，第三个标签相当于第一个盒子在左上角排列，一部分图被两个浮动标签覆盖，但文字不覆盖。 */
+      margin: 0 auto ;
+      /* 因为有浮动，margin和第一个盒子的float矛盾，margin不生效 盒子无法水平居中 */
+      /* 不能居中，但是设置其他的不与第一个盒子float相矛盾的效果可生效 */
+      margin-top: 20px;
+      /*这个margin生效  盒子可下移*/
+    }
+    .three{
+      width: 300px;
+      height: 300px;
+      background-color: rgb(158, 177, 177);
+     
+    }
+  </style>
+</head>
+<body>
+  <div class="one">one</div>
+  <div class="two">two</div>
+  <div class="three">three</div>
+</body>
+</html>

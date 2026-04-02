@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    /* 过渡配合hover使用 ,谁变化谁添加过渡*/
+    .box{
+      width: 200px;
+      height: 200px;
+      background-color: #d38d8d;
+      transition: all 2s;
+      /* 所有都用过渡添加all */
+      /* transition: width 2s,background-color 1s; */
+    }
+    /* 添加多个，中间用逗号隔开 */
+
+    .box:hover {
+      width: 300px;
+      height: 250px;
+      background-color: #a1eaa5;
+    }
+  </style>
+</head>
+<body>
+  <div class="box"></div>
+</body>
+</html>

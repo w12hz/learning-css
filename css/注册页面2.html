@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      background-image:url(../4.jpg) ;
+      /* background-repeat: no-repeat; */
+      background-position: center;
+      background-size: cover;
+      font-family: 宋体;
+    }
+    .box1{
+      width: 430px;
+      height: 490px;
+      margin:200px auto;
+      border: #696e76 solid 2px;
+      background-color: beige;
+    }
+   
+     .two{
+      width: 400px;
+      height: 460px;
+    
+      background-color:rgba(87, 149, 202,0.1) ;
+      border: 2px solid #edeef0;
+      
+       margin-top: 15px;
+       margin-left: 15px;
+      line-height: 20px;
+    }
+    
+    .center{
+      text-align: center;
+      color: rgb(67, 77, 138);
+      font-family: 宋体;
+    }
+    input{
+      height: 20px;
+    }
+    button{
+     color: rgb(127, 255, 253);
+     width: 150px;
+      height: 40px;
+      line-height: 5px;
+      background-color:rgb(205, 172, 172);
+     padding: 1em;
+     display:inline-block;
+     font-family: 宋体;
+     font-size: large;
+      text-decoration:none;
+    }
+    .one{
+      margin: 0 100px;
+      
+    }
+    .three{
+      font-size: x-small;
+    }
+   
+    button:hover{
+      color: crimson;
+      /* border: 1px solid rgb(167, 152, 152); */
+      background-color: rgba(30, 210, 195,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="box1">
+  <div class="two">
+    <form>
+    <h2 class="center">注 册 页 面</h3>
+    <hr>
+  用户名：<input type="text" placeholder="请输入用户名">
+  <br>
+  <br>
+  手机号码：<input type="number" placeholder="请输入手机号码">
+  <br>
+  <br>
+  性别：<label for="nan"><input type="radio" name="sex" id="nan">男</label><label for="nv"><input type="radio" name="sex" id="nv">女</label>
+  <br>
+  <br>
+  密码：<input type="password" placeholder="请输入密码">
+  <br>
+  <br>
+  确认密码：<input type="password" placeholder="请确认密码">
+  <br>
+  <br>
+  邮箱: <input type="email" placeholder="电子邮箱">
+  <br>
+  <br>
+  头像：<input type="file">
+  <br>
+  <br>
+  <p class="three"><input type="checkbox">我已阅读并同意服务条款和隐私协议</p>
+  <a href="#"> <button type="submit" class="one">立即注册</button></a>
+ 
+ <!-- <a href="#"> <button type="reset" class="two">重置</button></a> -->
+  </form>
+  </div>
+  </div>
+</body>
+</html>

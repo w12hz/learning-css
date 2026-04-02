@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .father{
+      width: 1260px;
+      height: 1600px;
+      background-color: #f01010;
+      line-height: 1600px;
+      text-align: center;
+      /* 添加text-align让图片居中 
+      浏览器吧行内行内块视为文字，可用text-align*/
+
+    }
+    /* 让图片在中间左边 ：给father加行高，给img加vertical-align  line-height和height设置为一样高才生效 */
+    img{
+      vertical-align: middle;
+      /* display: block; */
+    }
+  </style>
+</head>
+<body>
+  <div class="father">
+    <img src="../注册图.webp" alt="">
+  </div>
+</body>
+</html>

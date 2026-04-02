@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box{
+      position:absolute;
+      /* 若只加position，不加left top, 则盒子脱标，不占位置 */
+      left: 0;
+      
+      top: 0;
+      /* 父级为body,无定位，一浏览器为参照物，top为0，则盒子在浏览器最上面 */
+      width: 200px;
+      height: 200px;
+      background-color: #9a6565;
+    }
+  </style>
+</head>
+<body>
+  <p>CSDN是全球知名中文IT技术交流平台</p>
+  <p>CSDN是全球知名中文IT技术交流平台</p>
+  <p>CSDN是全球知名中文IT技术交流平台</p>
+  <p>CSDN是全球知名中文IT技术交流平台</p>
+  <p>CSDN是全球知名中文IT技术交流平台</p>
+  <p>CSDN是全球知名中文IT技术交流平台</p>
+  <div class="box"></div>
+    <p>CSDN是全球知名中文IT技术交流平台</p>
+    <p>CSDN是全球知名中文IT技术交流平台</p>
+    <p>CSDN是全球知名中文IT技术交流平台</p>
+    <p>CSDN是全球知名中文IT技术交流平台</p>
+    <p>CSDN是全球知名中文IT技术交流平台</p>
+    <p>CSDN是全球知名中文IT技术交流平台</p>
+  
+</body>
+</html>
